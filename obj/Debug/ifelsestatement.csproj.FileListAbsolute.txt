@@ -1,0 +1,7 @@
+C:\Users\Lenovo\source\repos\ifelsestatement\bin\Debug\ifelsestatement.exe.config
+C:\Users\Lenovo\source\repos\ifelsestatement\bin\Debug\ifelsestatement.exe
+C:\Users\Lenovo\source\repos\ifelsestatement\bin\Debug\ifelsestatement.pdb
+C:\Users\Lenovo\source\repos\ifelsestatement\obj\Debug\ifelsestatement.csproj.AssemblyReference.cache
+C:\Users\Lenovo\source\repos\ifelsestatement\obj\Debug\ifelsestatement.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\source\repos\ifelsestatement\obj\Debug\ifelsestatement.exe
+C:\Users\Lenovo\source\repos\ifelsestatement\obj\Debug\ifelsestatement.pdb
